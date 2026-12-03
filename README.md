@@ -1,6 +1,6 @@
 # Chinese Puzzle Tangram Catalogue
 
-An editable LaTeX catalogue of the tangrams in the supplied *Chinese Puzzle* scan. The puzzle section shows up to four large vector silhouettes per page. For a solved puzzle, the puzzle and solution are generated from the same TangramTikz piece placements. The puzzle uses solid fills and links to the solution, which shows the piece borders. Unresolved figures use editable TikZ outlines traced from the scan.
+An editable LaTeX catalogue of the tangrams in the supplied *Chinese Puzzle* scan. The puzzle section shows up to four large vector silhouettes per page. For an exact assembly, the puzzle and solution use the same TangramTikz piece placements. The puzzle uses solid fills and links to the solution, which shows the piece borders. Other silhouettes use editable TikZ outlines traced from the scan. The solutions section labels provisional layouts separately from exact geometry.
 
 - `catalogue.pdf` is the compiled catalogue.
 - `catalogue.tex` sets the page layout and display mode.
@@ -36,6 +36,8 @@ The generator thresholds page images, groups ink components, and applies hand-se
 The answer-key pass uses the printed seams as independent piece evidence. It runs on the inventory render, then on a 4× PDF render to preserve faint boundaries. It assigns the seven ink components to the piece inventory, fits a common scale, and records the solution page. For entries with a separate puzzle silhouette, it checks the match against that plate. The answer-key overlap measures the fit to the separated pieces and is distinct from the database silhouette overlap.
 
 Additional passes check repeated book silhouettes against previously recovered layouts and look for piece seams on the original puzzle plates. The scan-edge pass checks shortlisted database layouts at 110 pixels. It requires at least 88% direct silhouette overlap, at least 97.5% agreement in both directions after allowing a one-pixel boundary tolerance, and no more than 2.5% overlap between any two pieces. All recovered layouts retain their source in the coordinate data.
+
+The exact-contact pass solves neighboring vertex and edge constraints in the form `a + b*sqrt(2)`, using rational coefficients. It checks for overlapping interiors and requires a connected contact graph before comparing the assembled silhouette with the scan. The exact-cover pass works directly from silhouettes that can be represented on a half- or quarter-unit grid. It divides the reconstructed outline into elementary triangles and requires each triangle to be covered exactly once by the seven standard pieces. The recovered polygon explains the scan within its matching tolerance. The precise original outline, including the spacing of independent components, may be ambiguous in the scan.
 
 ## Sources
 
