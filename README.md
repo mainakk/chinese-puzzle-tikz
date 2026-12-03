@@ -33,7 +33,9 @@ The input scan is supplied locally. The command checks its SHA-256 because figur
 
 The generator thresholds page images, groups ink components, and applies hand-selected crops to difficult plates and figures recovered from the answer key. It matches silhouettes against pinned KiloGram SVGs and the classic seven-piece Peces catalogue. A layout requires all seven canonical pieces at a common scale, at least 91% silhouette intersection over union at preview resolution, and pairwise piece overlap within 2.5% of the smaller piece. Reconstructed seams can differ from the book's solution. Scan damage and tightly spaced figures can affect the vector contours.
 
-The answer-key pass uses the printed seams as independent piece evidence. It assigns the seven ink components to the piece inventory, fits a common scale and records the solution page. For entries with a separate puzzle silhouette, it checks the match against that plate. The answer-key overlap measures the fit to the separated pieces and is distinct from the database silhouette overlap.
+The answer-key pass uses the printed seams as independent piece evidence. It runs on the inventory render, then on a 4× PDF render to preserve faint boundaries. It assigns the seven ink components to the piece inventory, fits a common scale, and records the solution page. For entries with a separate puzzle silhouette, it checks the match against that plate. The answer-key overlap measures the fit to the separated pieces and is distinct from the database silhouette overlap.
+
+Additional passes check repeated book silhouettes against previously recovered layouts and look for piece seams on the original puzzle plates. The scan-edge pass checks shortlisted database layouts at 110 pixels. It requires at least 88% direct silhouette overlap, at least 97.5% agreement in both directions after allowing a one-pixel boundary tolerance, and no more than 2.5% overlap between any two pieces. All recovered layouts retain their source in the coordinate data.
 
 ## Sources
 

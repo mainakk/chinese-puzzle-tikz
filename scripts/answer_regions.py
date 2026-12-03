@@ -259,3 +259,30 @@ def boxes_for(rows):
     for top, bottom, columns in rows:
         for left, right in zip(columns, columns[1:]):
             yield left, top, right, bottom
+
+
+# The page 89/90 key interleaves the shapes. The recovered layout is attached
+# only when its outline identifies a unique puzzle on the corresponding plate.
+_mixed_89_90 = [
+    (80, 125, [157, 194, 246, 285]),
+    (126, 154, [158, 193, 226, 259, 287]),
+    (155, 186, [158, 192, 224, 258, 287]),
+    (187, 219, [157, 191, 224, 257, 287]),
+]
+DETAIL_ROWS = {
+    118: {89: _mixed_89_90, 90: _mixed_89_90},
+    116: {
+        78: [
+            (50, 84, [184, 212, 239, 281]),
+            (85, 120, [183, 212, 239, 281]),
+            (121, 155, [184, 212]),
+            (113, 153, [216, 239]),
+            (134, 161, [240, 276]),
+            (154, 189, [211, 238]),
+            (158, 202, [183, 211]),
+            (157, 203, [238, 275]),
+            (187, 218, [210, 239]),
+            (216, 258, [170, 194, 220, 255, 293]),
+        ]
+    },
+}

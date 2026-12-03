@@ -8,7 +8,7 @@ import cv2 as cv
 import numpy as np
 from scipy.optimize import linear_sum_assignment
 
-from answer_regions import KEY_ROWS, boxes_for
+from answer_regions import DETAIL_ROWS, KEY_ROWS, boxes_for
 from match import norm, rotate, tilt
 from reconstruct import (
     BASE,
@@ -34,11 +34,12 @@ def feature_overlap(a, b):
     return float(np.minimum(a, b).sum() / np.maximum(a, b).sum())
 
 
-def read_key_variants(gray):
+def read_key_variants(gray, detail=False):
     # Faint or interrupted seams can separate at different dark-ink thresholds.
     for threshold in (75, 100, 125, 150, 175):
         ink = np.uint8(gray < threshold)
-        for side in (1, 2, 3):
+        sides = (1, 2, 4, 6) if detail and max(gray.shape) > 120 else (1, 2, 3)
+        for side in sides:
             cut = cv.erode(ink, np.ones((side, side), np.uint8)) if side > 1 else ink
             _, labels, stats, _ = cv.connectedComponentsWithStats(cut, connectivity=4)
             keep = np.flatnonzero(stats[1:, 4] > max(6, ink.sum() * 0.027)) + 1
@@ -95,10 +96,10 @@ def fit_components(components):
     return fits
 
 
-def fit_key(gray):
+def fit_key(gray, detail=False):
     reference = np.uint8(gray < 135)
     best = None
-    for _, components in read_key_variants(gray):
+    for _, components in read_key_variants(gray, detail):
         fits = fit_components(components)
         if fits is None:
             continue
@@ -134,8 +135,9 @@ def fit_key(gray):
     return best
 
 
-def grey(page):
-    return cv.imread(str(d / f"gray-{page:03}.png"), 0)
+def grey(page, detail=False):
+    prefix = "detail" if detail else "gray"
+    return cv.imread(str(d / f"{prefix}-{page:03}.png"), 0)
 
 
 def layout(page, region, fit):
@@ -150,7 +152,20 @@ def layout(page, region, fit):
 
 
 def main():
-    path = ROOT / "data" / "puzzles.json"
+    import argparse
+    from pathlib import Path
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--detail", action="store_true")
+    parser.add_argument(
+        "--pages",
+        nargs="+",
+        type=int,
+        help="Limit recovery to these answer-key PDF pages",
+    )
+    parser.add_argument("--data", type=Path, default=ROOT / "data" / "puzzles.json")
+    args = parser.parse_args()
+    path = args.data
     entries = json.loads(path.read_text(encoding="utf8"))
     index = {(e["pdf_page"], e["printed_page"], e["figure"]): e for e in entries}
     with (d / "all-puzzles.pkl").open("rb") as stream:
@@ -162,12 +177,22 @@ def main():
     added = 0
     traced = 0
     for printed, key in inventory.items():
-        if not isinstance(key, tuple) or key[0] == 7:
+        if (
+            not isinstance(key, tuple)
+            or key[0] == 7
+            or (args.pages and key[0] not in args.pages)
+        ):
             continue
-        im = grey(key[0])
+        im = grey(key[0], args.detail)
+        factor = im.shape[0] / grey(key[0]).shape[0]
         for order, (x, y, mask) in enumerate(puzzles[key], 1):
             h, w = mask.shape
-            fit = fit_key(im[max(0, y - 2) : y + h + 2, max(0, x - 2) : x + w + 2])
+            entry = index[key[0], printed, order]
+            if args.detail and "layout" in entry:
+                continue
+            X, Y = round((x + w + 2) * factor), round((y + h + 2) * factor)
+            x, y = round(max(0, x - 2) * factor), round(max(0, y - 2) * factor)
+            fit = fit_key(im[y:Y, x:X], args.detail)
             if fit is None:
                 continue
             entry = index[key[0], printed, order]
@@ -177,8 +202,14 @@ def main():
                 key[0], f"printed plate {printed}, figure {order}", fit
             )
 
-    for page, plates in KEY_ROWS.items():
-        im = grey(page)
+    all_rows = {page: dict(plates) for page, plates in KEY_ROWS.items()}
+    if args.detail:
+        for page, plates in DETAIL_ROWS.items():
+            all_rows.setdefault(page, {}).update(plates)
+    for page, plates in all_rows.items():
+        if args.pages and page not in args.pages:
+            continue
+        im = grey(page, args.detail)
         scale = im.shape[0] / 490
         for printed, rows in plates.items():
             key = inventory.get(str(printed))
@@ -188,7 +219,7 @@ def main():
             for n, box in enumerate(boxes_for(rows), 1):
                 x, y, X, Y = [round(q * scale) for q in box]
                 crop = im[y:Y, x:X]
-                fit = fit_key(crop)
+                fit = fit_key(crop, args.detail)
                 if fit is not None:
                     ink = np.uint8(crop < 135)
                     ink = cv.morphologyEx(
@@ -220,6 +251,8 @@ def main():
                 used_answers.add(n)
                 used_questions.add(order)
                 entry = index[key, str(printed), order]
+                if args.detail and "layout" in entry:
+                    continue
                 added += "layout" not in entry
                 traced += 1
                 entry["layout"] = layout(

@@ -54,7 +54,11 @@ def tile(entry, solution=False):
         kind = (
             f"Printed answer key, PDF p. {layout['answer_pdf_page']}"
             if source == "Printed answer key"
-            else f"Reconstructed from {source}"
+            else {
+                "Printed puzzle seams": "Piece seams on the puzzle plate",
+                "Repeated book silhouette": "Repeated silhouette in the book",
+                "Scan components": "Visible pieces in the scan",
+            }.get(source, f"Reconstructed from {source}")
         )
         diagram = piece_layout(layout)
     else:

@@ -75,6 +75,10 @@ def main():
         ("match.py", []),
         ("reconstruct.py", []),
         ("recover_answers.py", []),
+        ("reuse_layouts.py", []),
+        ("recover_answers.py", ["--detail"]),
+        ("recover_puzzle_seams.py", [str(scan)]),
+        ("recheck_layouts.py", []),
         ("build_latex.py", []),
     ):
         run(sys.executable, str(ROOT / "scripts" / script), *extra, cwd=ROOT, env=env)

@@ -5,6 +5,15 @@ from workdir import d
 import sys
 
 doc = f.open(sys.argv[1])
+for i in range(104, min(len(doc), 123)):
+    pix = doc[i].get_pixmap(matrix=f.Matrix(4, 4), colorspace=f.csGRAY)
+    Image.frombytes("L", (pix.width, pix.height), pix.samples).save(
+        d / f"detail-{i+1:03}.png"
+    )
+
+if "--detail-only" in sys.argv[2:]:
+    sys.exit()
+
 for start in range(0, len(doc), 30):
     sheet = Image.new("RGB", (1000, 1300), "white")
     draw = ImageDraw.Draw(sheet)
