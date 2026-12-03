@@ -1431,7 +1431,64 @@
      7.7949
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 2",
+   "answer_pdf_page": 105,
+   "overlap": 0.8143,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 2.09625,
+     "y": 4.76841,
+     "rotation": 177.22978,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.50116,
+     "y": 3.4437,
+     "rotation": 39.09386,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.20592,
+     "y": 2.22337,
+     "rotation": -6.34019,
+     "mirror": -1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.04666,
+     "y": 1.34978,
+     "rotation": 88.91908,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 1.99974,
+     "rotation": -89.07595,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.49508,
+     "y": 0.93829,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.82784,
+     "y": 0.80485,
+     "rotation": -49.96974,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -1613,7 +1670,64 @@
      7.5789
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 4",
+   "answer_pdf_page": 105,
+   "overlap": 0.8253,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 2.0,
+     "y": 4.72052,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.33693,
+     "y": 4.75087,
+     "rotation": -87.8789,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.05804,
+     "y": 1.41924,
+     "rotation": 90.8551,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 2.43204,
+     "y": 3.6477,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.39123,
+     "y": 2.55711,
+     "rotation": -177.7974,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.44302,
+     "y": 2.184,
+     "rotation": 91.21888,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.04297,
+     "y": 1.99893,
+     "rotation": -88.12212,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -1809,7 +1923,64 @@
      7.8095
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 6",
+   "answer_pdf_page": 105,
+   "overlap": 0.8253,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 2.83198,
+     "y": 5.13759,
+     "rotation": 178.29019,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.16558,
+     "y": 4.21296,
+     "rotation": 87.39744,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.37822,
+     "y": 4.24968,
+     "rotation": -136.80874,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 2.61617,
+     "y": 2.98973,
+     "rotation": -56.30993,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.22005,
+     "y": 1.08225,
+     "rotation": 136.33222,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 1.03585,
+     "y": 0.77853,
+     "rotation": -45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.4137,
+     "y": 0.0,
+     "rotation": 133.45184,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -2251,7 +2422,64 @@
      6.3158
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 11",
+   "answer_pdf_page": 105,
+   "overlap": 0.7857,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 2.28228,
+     "y": 2.71477,
+     "rotation": 93.17983,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.75472,
+     "y": 3.74125,
+     "rotation": -1.90915,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.03685,
+     "y": 3.58591,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.4607,
+     "y": 2.65155,
+     "rotation": -2.72631,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 0.1874,
+     "rotation": -3.36646,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.4519,
+     "y": 2.26068,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 3.51735,
+     "y": 0.99948,
+     "rotation": -88.15239,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -2319,7 +2547,64 @@
      7.0698
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 12",
+   "answer_pdf_page": 105,
+   "overlap": 0.7779,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 0.0,
+     "y": 5.18625,
+     "rotation": -45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.3064,
+     "y": 5.21491,
+     "rotation": 45.0,
+     "mirror": -1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.8593,
+     "y": 2.82768,
+     "rotation": 42.2073,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.53284,
+     "y": 3.93466,
+     "rotation": -137.48955,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.82169,
+     "y": 2.19215,
+     "rotation": -90.98776,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 5.15591,
+     "y": 1.61834,
+     "rotation": -140.44033,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.81792,
+     "y": 0.0,
+     "rotation": 128.65981,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -2723,7 +3008,64 @@
      5.2
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 16",
+   "answer_pdf_page": 105,
+   "overlap": 0.7894,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 3.19397,
+     "y": 5.27833,
+     "rotation": 176.87787,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 3.92797,
+     "y": 5.22864,
+     "rotation": -43.66778,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 4.63664,
+     "y": 4.23984,
+     "rotation": -138.01279,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.93222,
+     "y": 1.34498,
+     "rotation": 45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.23375,
+     "y": 2.83081,
+     "rotation": 137.1211,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.98046,
+     "y": 3.14801,
+     "rotation": 176.82017,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 0.07138,
+     "rotation": -2.04541,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -3107,7 +3449,64 @@
      7.6279
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 20",
+   "answer_pdf_page": 105,
+   "overlap": 0.8275,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 2.03007,
+     "y": 5.25167,
+     "rotation": 179.13195,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.58836,
+     "y": 3.05915,
+     "rotation": 85.91438,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.24716,
+     "y": 4.22977,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.85781,
+     "y": 3.89754,
+     "rotation": -88.15239,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.89772,
+     "y": 1.67279,
+     "rotation": 91.90915,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 1.83071,
+     "y": 2.27211,
+     "rotation": -87.51045,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.8041,
+     "y": 0.99926,
+     "rotation": -87.7974,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -3205,7 +3604,64 @@
      7.6
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 105, printed plate 13-14, figure 21",
+   "answer_pdf_page": 105,
+   "overlap": 0.7963,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 4.40671,
+     "y": 5.25521,
+     "rotation": -129.80557,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.0961,
+     "y": 2.65193,
+     "rotation": 45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.204,
+     "y": 0.44686,
+     "rotation": 47.72631,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.84018,
+     "y": 3.06717,
+     "rotation": -129.09386,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.15617,
+     "y": 0.78694,
+     "rotation": 51.34019,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.74757,
+     "y": 1.6473,
+     "rotation": -126.67435,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.34125,
+     "y": 0.54627,
+     "rotation": -33.11134,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 105,
@@ -4065,7 +4521,64 @@
      7.876
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 106, printed plate 17, figure 1",
+   "answer_pdf_page": 106,
+   "overlap": 0.9274,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 1.88511,
+     "y": 4.29639,
+     "rotation": 45.46581,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.17391,
+     "y": 4.34324,
+     "rotation": 2.86241,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.87601,
+     "y": 2.79878,
+     "rotation": 134.33121,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.08565,
+     "y": 2.68605,
+     "rotation": -179.68519,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.98462,
+     "y": 0.64145,
+     "rotation": 89.12532,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.83957,
+     "y": 1.28321,
+     "rotation": -48.69139,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.96303,
+     "y": 0.99993,
+     "rotation": -89.30972,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 106,
@@ -4259,7 +4772,64 @@
      6.9381
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 106, printed plate 18, figure 1",
+   "answer_pdf_page": 106,
+   "overlap": 0.8984,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 2.02773,
+     "y": 5.87263,
+     "rotation": -42.66269,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 1.97981,
+     "y": 5.83011,
+     "rotation": 54.26452,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.35415,
+     "y": 2.5555,
+     "rotation": 45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.25702,
+     "y": 1.31537,
+     "rotation": -2.1211,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 4.79028,
+     "y": 0.77649,
+     "rotation": 133.11181,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.76229,
+     "y": 1.16995,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.94449,
+     "y": 0.70711,
+     "rotation": -45.0,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 106,
@@ -4719,59 +5289,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrat.001",
-   "overlap": 0.9203,
+   "source": "Printed answer key",
+   "id": "PDF p. 106, printed plate 19, answer 2",
+   "answer_pdf_page": 106,
+   "overlap": 0.8966,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 3.00143,
-     "y": 1.96538,
-     "rotation": 178.67573,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 2.04802,
-     "y": 3.99264,
-     "rotation": -91.32427,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.95324,
-     "y": 0.01386,
-     "rotation": 88.67573,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 8e-05,
-     "y": 2.06329,
-     "rotation": -1.32427,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 3.01481,
-     "y": 2.97914,
-     "rotation": -91.32427,
-     "mirror": 1
-    },
-    {
      "piece": "TangSqua",
-     "x": 3.02506,
-     "y": 2.96744,
-     "rotation": 178.6758,
+     "x": 1.73993,
+     "y": 4.35959,
+     "rotation": -93.46823,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.9562,
+     "x": 0.03771,
+     "y": 2.20425,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.22137,
+     "y": 2.17716,
+     "rotation": 89.02898,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.14849,
+     "y": 2.18814,
+     "rotation": -1.84761,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.26668,
+     "y": 3.09567,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.95439,
      "y": 0.0,
-     "rotation": -91.32401,
-     "mirror": -1
+     "rotation": 88.70783,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.15639,
+     "y": 1.94487,
+     "rotation": 177.8789,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.9277,
+   "answer_box_at_490px": [
+    185,
+    323,
+    256,
+    391
    ]
   }
  },
@@ -6561,7 +7139,71 @@
      3.0995
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 107, printed plate 23, answer 4",
+   "answer_pdf_page": 107,
+   "overlap": 0.8469,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 0.0,
+     "y": 2.54759,
+     "rotation": 42.61406,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.65051,
+     "y": 3.98332,
+     "rotation": -135.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.13987,
+     "y": 2.46589,
+     "rotation": -53.1301,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.06747,
+     "y": 0.68018,
+     "rotation": 133.02507,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 4.34293,
+     "y": 1.65584,
+     "rotation": 177.8789,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 5.96678,
+     "y": 0.17694,
+     "rotation": 135.93919,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 5.75251,
+     "y": 0.75512,
+     "rotation": -46.30195,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.9181,
+   "answer_box_at_490px": [
+    194,
+    336,
+    273,
+    381
+   ]
+  }
  },
  {
   "pdf_page": 16,
@@ -6941,59 +7583,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrat.incomplet.011",
-   "overlap": 0.9228,
+   "source": "Printed answer key",
+   "id": "PDF p. 108, printed plate 25, answer 3",
+   "answer_pdf_page": 108,
+   "overlap": 0.8637,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 0.02449,
-     "y": 0.99993,
-     "rotation": 0.70153,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 2.0121,
-     "y": 2.02434,
-     "rotation": 0.70153,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.99985,
-     "y": 3.02427,
-     "rotation": -179.29832,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.03665,
-     "y": 0.01225,
-     "rotation": 0.70153,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 3.01202,
-     "y": 2.03658,
-     "rotation": -179.29857,
-     "mirror": 1
-    },
-    {
      "piece": "TangSqua",
-     "x": 0.02449,
-     "y": 0.99992,
-     "rotation": -89.29825,
+     "x": 1.01625,
+     "y": 3.72284,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.51831,
+     "y": 1.65964,
+     "rotation": 88.05851,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.01217,
-     "y": 2.0121,
-     "rotation": 0.70128,
+     "x": 1.27916,
+     "y": 3.43073,
+     "rotation": -86.82017,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.05763,
+     "y": 1.51595,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.50074,
+     "y": 2.29841,
+     "rotation": -89.02898,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.03448,
+     "y": 2.14028,
+     "rotation": -90.98776,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.60039,
+     "y": 0.0,
+     "rotation": -0.0,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8643,
+   "answer_box_at_490px": [
+    192,
+    138,
+    226,
+    170
    ]
   }
  },
@@ -9161,7 +9811,71 @@
      6.3607
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 108, printed plate 26, answer 8",
+   "answer_pdf_page": 108,
+   "overlap": 0.7898,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 3.56698,
+     "y": 3.83249,
+     "rotation": 92.48955,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.49139,
+     "y": 1.39791,
+     "rotation": 47.3533,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.18261,
+     "y": 3.89114,
+     "rotation": -138.69139,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.27486,
+     "y": 2.44457,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.66976,
+     "y": 2.18388,
+     "rotation": -87.8789,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.79821,
+     "y": 0.10774,
+     "rotation": -2.08257,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.0,
+     "y": 0.0,
+     "rotation": -126.8699,
+     "mirror": -1
+    }
+   ],
+   "puzzle_overlap": 0.8439,
+   "answer_box_at_490px": [
+    103,
+    368,
+    158,
+    410
+   ]
+  }
  },
  {
   "pdf_page": 19,
@@ -9695,7 +10409,71 @@
      7.9606
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 108, printed plate 28, answer 3",
+   "answer_pdf_page": 108,
+   "overlap": 0.9239,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 0.0,
+     "y": 3.92582,
+     "rotation": 45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.3657,
+     "y": 3.19136,
+     "rotation": -44.61024,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.54899,
+     "y": 5.13505,
+     "rotation": -137.53854,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.4939,
+     "y": 4.30259,
+     "rotation": -90.93919,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.58441,
+     "y": 3.80066,
+     "rotation": -91.76239,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.25495,
+     "y": 3.2193,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.59732,
+     "y": 0.99989,
+     "rotation": -89.16968,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.9006,
+   "answer_box_at_490px": [
+    173,
+    326,
+    230,
+    410
+   ]
+  }
  },
  {
   "pdf_page": 20,
@@ -10183,7 +10961,71 @@
      1.9111
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 109, printed plate 29, answer 3",
+   "answer_pdf_page": 109,
+   "overlap": 0.8043,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 3.88406,
+     "y": 1.33447,
+     "rotation": 92.64255,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.09569,
+     "y": 2.5881,
+     "rotation": 136.54816,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.30872,
+     "y": 0.35784,
+     "rotation": 47.43665,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.93561,
+     "y": 2.36637,
+     "rotation": -43.63607,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 5.58002,
+     "y": 1.1379,
+     "rotation": -63.43495,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.11019,
+     "y": 0.76624,
+     "rotation": 134.1186,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 5.91305,
+     "y": 0.15617,
+     "rotation": 141.34019,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8434,
+   "answer_box_at_490px": [
+    38,
+    113,
+    93,
+    157
+   ]
+  }
  },
  {
   "pdf_page": 21,
@@ -11289,7 +12131,71 @@
      7.8554
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 109, printed plate 30, answer 1",
+   "answer_pdf_page": 109,
+   "overlap": 0.8941,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 3.46657,
+     "y": 4.15137,
+     "rotation": -178.51213,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.84714,
+     "y": 3.11405,
+     "rotation": -41.82017,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.44636,
+     "y": 2.37752,
+     "rotation": 132.70939,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.0569,
+     "y": 2.27586,
+     "rotation": 179.28829,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 1.58871,
+     "y": 1.60582,
+     "rotation": -134.27478,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.82743,
+     "y": 0.0,
+     "rotation": 133.47923,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.89327,
+     "y": 1.44259,
+     "rotation": -133.29865,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.893,
+   "answer_box_at_490px": [
+    152,
+    124,
+    211,
+    195
+   ]
+  }
  },
  {
   "pdf_page": 22,
@@ -11585,7 +12491,71 @@
      7.9509
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 109, printed plate 30, answer 2",
+   "answer_pdf_page": 109,
+   "overlap": 0.8568,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 2.41467,
+     "y": 4.13507,
+     "rotation": 178.45184,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.56123,
+     "y": 3.06395,
+     "rotation": -41.82017,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.12132,
+     "y": 2.29059,
+     "rotation": 135.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.78133,
+     "y": 2.32112,
+     "rotation": 136.77147,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.76113,
+     "y": 0.10499,
+     "rotation": 88.91908,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.64212,
+     "y": 0.0,
+     "rotation": 135.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.6946,
+     "y": 0.02212,
+     "rotation": 46.1233,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8902,
+   "answer_box_at_490px": [
+    211,
+    124,
+    272,
+    195
+   ]
+  }
  },
  {
   "pdf_page": 22,
@@ -14093,59 +15063,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-88",
-   "overlap": 0.9461,
+   "source": "Printed answer key",
+   "id": "PDF p. 110, printed plate 34, answer 3",
+   "answer_pdf_page": 110,
+   "overlap": 0.7831,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 1.43477,
-     "y": 4.94626,
-     "rotation": 134.72223,
+     "piece": "TangSqua",
+     "x": 0.13849,
+     "y": 8.34374,
+     "rotation": -53.1301,
      "mirror": 1
     },
     {
      "piece": "TangSmalTri",
-     "x": 0.70367,
-     "y": 0.0,
-     "rotation": 44.72223,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.42791,
-     "y": 3.53206,
-     "rotation": -135.27777,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.00686,
-     "y": 2.12472,
-     "rotation": 44.72223,
+     "x": 1.4979,
+     "y": 6.61543,
+     "rotation": 144.78241,
      "mirror": 1
     },
     {
      "piece": "TangMedTri",
-     "x": 0.02057,
-     "y": 4.95312,
-     "rotation": -45.27777,
+     "x": 0.0,
+     "y": 4.77898,
+     "rotation": 43.5312,
      "mirror": 1
     },
     {
-     "piece": "TangSqua",
-     "x": 0.02742,
-     "y": 6.36731,
-     "rotation": -45.27777,
+     "piece": "TangBigTri",
+     "x": 1.67822,
+     "y": 5.82315,
+     "rotation": -136.93059,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.14556,
+     "y": 1.18584,
+     "rotation": 46.33222,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 0.70367,
-     "y": 0.0,
-     "rotation": -45.27777,
-     "mirror": -1
+     "x": 1.65767,
+     "y": 2.22063,
+     "rotation": -136.84761,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.73112,
+     "y": 1.41421,
+     "rotation": -135.0,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8668,
+   "answer_box_at_490px": [
+    94,
+    119,
+    114,
+    178
    ]
   }
  },
@@ -17097,7 +18075,71 @@
      6.6462
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 110, printed plate 38, answer 9",
+   "answer_pdf_page": 110,
+   "overlap": 0.8299,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 2.9375,
+     "y": 5.30175,
+     "rotation": -131.42367,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.53355,
+     "y": 3.42968,
+     "rotation": 135.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.92793,
+     "y": 2.97993,
+     "rotation": 130.23636,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.23309,
+     "y": 3.14356,
+     "rotation": -172.69424,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 1.74304,
+     "y": 1.89031,
+     "rotation": -132.27369,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.00646,
+     "y": 0.0,
+     "rotation": 2.60256,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 1.45916,
+     "rotation": -45.0,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8619,
+   "answer_box_at_490px": [
+    249,
+    346,
+    283,
+    385
+   ]
+  }
  },
  {
   "pdf_page": 31,
@@ -17525,7 +18567,71 @@
      7.283
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 111, printed plate 39, answer 4",
+   "answer_pdf_page": 111,
+   "overlap": 0.8325,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 2.32822,
+     "y": 3.39569,
+     "rotation": -3.12213,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.73808,
+     "y": 3.06662,
+     "rotation": -46.7357,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 4.33334,
+     "y": 3.17018,
+     "rotation": -178.02507,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.53238,
+     "y": 2.11326,
+     "rotation": 1.59114,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.03146,
+     "y": 2.25365,
+     "rotation": 135.83032,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.41406,
+     "y": 2.227,
+     "rotation": 135.8551,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.71486,
+     "y": 0.0,
+     "rotation": 91.13442,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8541,
+   "answer_box_at_490px": [
+    52,
+    137,
+    121,
+    199
+   ]
+  }
  },
  {
   "pdf_page": 31,
@@ -19239,7 +20345,71 @@
      6.8517
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 111, printed plate 42, answer 2",
+   "answer_pdf_page": 111,
+   "overlap": 0.8741,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 2.39299,
+     "y": 2.86434,
+     "rotation": 94.87927,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.33744,
+     "y": 0.94822,
+     "rotation": 49.6859,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.05559,
+     "y": 1.91921,
+     "rotation": 1.50744,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.28037,
+     "y": 1.09748,
+     "rotation": 140.40695,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.02438,
+     "y": 1.83904,
+     "rotation": -91.39718,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.53195,
+     "y": 0.67128,
+     "rotation": -42.16589,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.57909,
+     "y": 0.71498,
+     "rotation": 43.99491,
+     "mirror": -1
+    }
+   ],
+   "puzzle_overlap": 0.8452,
+   "answer_box_at_490px": [
+    173,
+    290,
+    256,
+    372
+   ]
+  }
  },
  {
   "pdf_page": 34,
@@ -20263,7 +21433,71 @@
      6.1075
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 112, printed plate 44, answer 1",
+   "answer_pdf_page": 112,
+   "overlap": 0.8286,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 2.50928,
+     "y": 5.90066,
+     "rotation": -96.1155,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.5465,
+     "y": 4.40556,
+     "rotation": -141.17018,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.82305,
+     "y": 1.58224,
+     "rotation": 131.46771,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.23033,
+     "y": 1.18947,
+     "rotation": 174.4278,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.49258,
+     "y": 0.22752,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 2.67118,
+     "y": 1.00402,
+     "rotation": -87.8789,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.93402,
+     "y": 1.17961,
+     "rotation": 180.0,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8851,
+   "answer_box_at_490px": [
+    178,
+    76,
+    210,
+    122
+   ]
+  }
  },
  {
   "pdf_page": 36,
@@ -36543,59 +37777,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Castell.013",
-   "overlap": 0.9158,
+   "source": "Printed answer key",
+   "id": "PDF p. 114, printed plate 70, answer 2",
+   "answer_pdf_page": 114,
+   "overlap": 0.7982,
    "pieces": [
     {
      "piece": "TangSmalTri",
-     "x": 3.94675,
-     "y": 3.9848,
-     "rotation": 137.4453,
+     "x": 4.99907,
+     "y": 4.97215,
+     "rotation": 133.36342,
      "mirror": 1
     },
     {
-     "piece": "TangSmalTri",
-     "x": 4.05058,
-     "y": 1.5844,
-     "rotation": -132.5547,
+     "piece": "TangSqua",
+     "x": 3.8571,
+     "y": 4.6691,
+     "rotation": -91.84761,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 3.70128,
+     "y": 3.42565,
+     "rotation": -46.33222,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.1759,
+     "y": 3.21572,
+     "rotation": -134.1449,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
-     "x": 2.69593,
-     "y": 0.11303,
-     "rotation": 47.4453,
+     "x": 3.46175,
+     "y": 0.25115,
+     "rotation": 41.98721,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
      "x": 0.0,
-     "y": 0.0,
-     "rotation": 2.4453,
+     "y": 0.35914,
+     "rotation": -4.08562,
      "mirror": 1
     },
     {
-     "piece": "TangMedTri",
-     "x": 2.57646,
-     "y": 2.94159,
-     "rotation": -42.5547,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 3.75764,
-     "y": 3.98516,
-     "rotation": -177.55476,
-     "mirror": 1
-    },
-    {
-     "piece": "TangPara",
-     "x": 2.58702,
-     "y": 2.82209,
-     "rotation": -132.55496,
+     "piece": "TangSmalTri",
+     "x": 5.20438,
+     "y": 1.41146,
+     "rotation": -138.57633,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8544,
+   "answer_box_at_490px": [
+    104,
+    164,
+    148,
+    214
    ]
   }
  },
@@ -36897,59 +38139,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrat.incomplet.008",
-   "overlap": 0.9612,
+   "source": "Printed answer key",
+   "id": "PDF p. 114, printed plate 72, answer 2",
+   "answer_pdf_page": 114,
+   "overlap": 0.8214,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 0.00034,
-     "y": 1.42881,
-     "rotation": 45.01302,
+     "piece": "TangBigTri",
+     "x": 0.69183,
+     "y": 3.64563,
+     "rotation": -47.07003,
      "mirror": 1
     },
     {
      "piece": "TangSmalTri",
-     "x": 0.00066,
-     "y": 0.01062,
-     "rotation": 45.01302,
+     "x": 0.14433,
+     "y": 2.23245,
+     "rotation": 43.02507,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
-     "x": 2.99803,
-     "y": 2.84171,
-     "rotation": -134.98698,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.16697,
-     "y": 2.82553,
-     "rotation": -44.98698,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 0.0,
-     "y": 0.00258,
-     "rotation": 0.01302,
+     "x": 3.94873,
+     "y": 3.13667,
+     "rotation": -140.71059,
      "mirror": 1
     },
     {
      "piece": "TangSqua",
-     "x": 0.70861,
-     "y": 2.13409,
-     "rotation": -134.98705,
+     "x": 0.93455,
+     "y": 2.61482,
+     "rotation": -138.01279,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.04874,
+     "y": 0.24371,
+     "rotation": 46.97493,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 3.0,
-     "y": 0.00023,
-     "rotation": 0.01315,
+     "x": 1.52108,
+     "y": 1.18189,
+     "rotation": 180.0,
      "mirror": -1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.24248,
+     "y": 0.19514,
+     "rotation": -5.59934,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8811,
+   "answer_box_at_490px": [
+    87,
+    314,
+    121,
+    345
    ]
   }
  },
@@ -37371,7 +38621,71 @@
      6.7532
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 114, printed plate 73, answer 2",
+   "answer_pdf_page": 114,
+   "overlap": 0.833,
+   "pieces": [
+    {
+     "piece": "TangPara",
+     "x": 2.13928,
+     "y": 2.94539,
+     "rotation": -45.67404,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.11056,
+     "y": 5.20545,
+     "rotation": -133.78112,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 3.79054,
+     "y": 2.63798,
+     "rotation": 133.93909,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.55292,
+     "y": 2.66382,
+     "rotation": -55.49148,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.4204,
+     "y": 2.27629,
+     "rotation": -35.53768,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 0.10856,
+     "rotation": -2.07003,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.45332,
+     "y": 2.13741,
+     "rotation": -94.08562,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.876,
+   "answer_box_at_490px": [
+    205,
+    257,
+    245,
+    307
+   ]
+  }
  },
  {
   "pdf_page": 65,
@@ -38211,59 +39525,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-50",
-   "overlap": 0.966,
+   "source": "Printed answer key",
+   "id": "PDF p. 114, printed plate 73, answer 8",
+   "answer_pdf_page": 114,
+   "overlap": 0.8275,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 2.0107,
-     "y": 3.00713,
-     "rotation": 179.79533,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 3.00355,
-     "y": 1.00357,
-     "rotation": 89.79533,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 2.00713,
-     "y": 2.00713,
-     "rotation": -90.20467,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.0,
-     "y": 0.01429,
-     "rotation": -0.20467,
-     "mirror": 1
-    },
-    {
      "piece": "TangMedTri",
-     "x": 1.01071,
-     "y": 3.0107,
-     "rotation": -0.20467,
+     "x": 1.4116,
+     "y": 4.13849,
+     "rotation": 4.51399,
      "mirror": 1
     },
     {
-     "piece": "TangSqua",
-     "x": 2.0107,
-     "y": 3.00713,
-     "rotation": -90.20467,
+     "piece": "TangBigTri",
+     "x": 3.21409,
+     "y": 3.84936,
+     "rotation": -179.3338,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.5137,
+     "y": 1.57447,
+     "rotation": -2.60256,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.00357,
-     "y": 1.01071,
-     "rotation": -90.20467,
-     "mirror": -1
+     "x": 2.0,
+     "y": 1.2565,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 2.46419,
+     "y": 1.14463,
+     "rotation": -85.81508,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.25485,
+     "y": 0.0433,
+     "rotation": 5.19443,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.8307,
+     "y": 1.05393,
+     "rotation": -93.17983,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8741,
+   "answer_box_at_490px": [
+    203,
+    336,
+    247,
+    386
    ]
   }
  },
@@ -39821,7 +41143,71 @@
      2.8
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 115, printed plate 74, answer 10",
+   "answer_pdf_page": 115,
+   "overlap": 0.8107,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 2.49925,
+     "rotation": -46.94149,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 4.784,
+     "y": 2.56715,
+     "rotation": 45.70732,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 4.29345,
+     "y": 1.64344,
+     "rotation": -41.05481,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 7.37617,
+     "y": 0.15885,
+     "rotation": 137.96094,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 3.85667,
+     "y": 0.0,
+     "rotation": 133.93909,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.34029,
+     "y": 1.45663,
+     "rotation": -137.38594,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.44047,
+     "y": 0.73778,
+     "rotation": -46.08092,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8572,
+   "answer_box_at_490px": [
+    54,
+    183,
+    123,
+    212
+   ]
+  }
  },
  {
   "pdf_page": 66,
@@ -39865,59 +41251,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrat.001",
-   "overlap": 0.9711,
+   "source": "Printed answer key",
+   "id": "PDF p. 115, printed plate 74, answer 11",
+   "answer_pdf_page": 115,
+   "overlap": 0.8306,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 0.70083,
-     "y": 0.70014,
-     "rotation": 45.09299,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 1.40779,
-     "y": 2.82592,
-     "rotation": -44.90701,
-     "mirror": 1
-    },
-    {
      "piece": "TangBigTri",
-     "x": 2.84082,
-     "y": 2.84311,
-     "rotation": -134.90701,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 2.84277,
-     "y": 0.01204,
-     "rotation": 135.09299,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 0.00943,
-     "y": 1.40877,
-     "rotation": 45.09299,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 1.40581,
-     "y": 2.82459,
-     "rotation": -134.90707,
+     "x": 0.48801,
+     "y": 3.63437,
+     "rotation": -42.06433,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 0.00229,
+     "x": 0.0,
+     "y": 3.48888,
+     "rotation": 136.08092,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.6431,
+     "y": 3.35088,
+     "rotation": -131.98721,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.02772,
+     "y": 1.15588,
+     "rotation": 45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.26825,
+     "y": 0.94764,
+     "rotation": -45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.46669,
+     "y": 0.01784,
+     "rotation": 131.82017,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.59781,
      "y": 0.0,
-     "rotation": 45.09273,
+     "rotation": 135.0,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8906,
+   "answer_box_at_490px": [
+    39,
+    215,
+    69,
+    252
    ]
   }
  },
@@ -39999,59 +41393,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-147",
-   "overlap": 0.9624,
+   "source": "Printed answer key",
+   "id": "PDF p. 115, printed plate 74, answer 12",
+   "answer_pdf_page": 115,
+   "overlap": 0.7951,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 1.99912,
-     "y": 0.05936,
-     "rotation": -1.70091,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 0.02968,
-     "y": 1.11829,
-     "rotation": -91.70091,
+     "piece": "TangBigTri",
+     "x": 0.39408,
+     "y": 1.55863,
+     "rotation": 0.0,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
-     "x": 2.08816,
-     "y": 3.05804,
-     "rotation": -91.70091,
+     "x": 2.75617,
+     "y": 3.48419,
+     "rotation": -87.95459,
      "mirror": 1
     },
     {
-     "piece": "TangBigTri",
-     "x": 0.02968,
-     "y": 1.11829,
-     "rotation": -1.70091,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 3.02836,
-     "y": 1.02924,
-     "rotation": 178.29909,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 3.02836,
-     "y": 1.02924,
-     "rotation": -91.70091,
+     "piece": "TangSmalTri",
+     "x": 1.0,
+     "y": 1.11476,
+     "rotation": 180.0,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 0.02968,
-     "y": 1.11829,
-     "rotation": 178.29909,
-     "mirror": -1
+     "x": 0.27967,
+     "y": 0.03255,
+     "rotation": 1.4321,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.95712,
+     "y": 0.19454,
+     "rotation": 94.76364,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 4.16492,
+     "y": 1.05738,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.57381,
+     "y": 0.0,
+     "rotation": 0.0,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8559,
+   "answer_box_at_490px": [
+    69,
+    215,
+    102,
+    252
    ]
   }
  },
@@ -40243,7 +41645,71 @@
      5.8667
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 115, printed plate 75, answer 1",
+   "answer_pdf_page": 115,
+   "overlap": 0.7915,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 1.78133,
+     "y": 3.42007,
+     "rotation": -47.48955,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.26017,
+     "y": 2.30959,
+     "rotation": 1.30195,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.70769,
+     "y": 3.24353,
+     "rotation": -175.03026,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.06017,
+     "y": 0.13528,
+     "rotation": 46.21888,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.60226,
+     "y": 2.2079,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.84599,
+     "y": 2.82759,
+     "rotation": -136.39718,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 3.53616,
+     "y": 1.93454,
+     "rotation": 174.80557,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.864,
+   "answer_box_at_490px": [
+    18,
+    279,
+    54,
+    309
+   ]
+  }
  },
  {
   "pdf_page": 67,
@@ -40611,7 +42077,71 @@
      2.4779
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 115, printed plate 75, answer 6",
+   "answer_pdf_page": 115,
+   "overlap": 0.8623,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 4.82937,
+     "y": 2.55492,
+     "rotation": 137.77022,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 6.9718,
+     "y": 2.38299,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 5.79759,
+     "y": 0.31715,
+     "rotation": 90.65854,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.99762,
+     "y": 2.27481,
+     "rotation": -177.2073,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.1566,
+     "y": 2.25297,
+     "rotation": -178.15239,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.15701,
+     "y": 0.99933,
+     "rotation": -87.27369,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.8422,
+     "y": 1.08402,
+     "rotation": -95.04245,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8428,
+   "answer_box_at_490px": [
+    94,
+    309,
+    154,
+    350
+   ]
+  }
  },
  {
   "pdf_page": 67,
@@ -41935,7 +43465,71 @@
      5.5082
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 115, printed plate 76, answer 5",
+   "answer_pdf_page": 115,
+   "overlap": 0.7778,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 2.90789,
+     "y": 3.89454,
+     "rotation": 137.1211,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.03199,
+     "y": 1.43367,
+     "rotation": 90.92405,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.62412,
+     "y": 3.47266,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.2859,
+     "y": 1.24201,
+     "rotation": 47.1211,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 4.26139,
+     "y": 2.50081,
+     "rotation": -135.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.24407,
+     "y": 1.51631,
+     "rotation": -135.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.99578,
+     "y": 0.69414,
+     "rotation": 43.95837,
+     "mirror": -1
+    }
+   ],
+   "puzzle_overlap": 0.8854,
+   "answer_box_at_490px": [
+    224,
+    202,
+    266,
+    236
+   ]
+  }
  },
  {
   "pdf_page": 68,
@@ -42187,59 +43781,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-9",
-   "overlap": 0.9323,
+   "source": "Printed answer key",
+   "id": "PDF p. 115, printed plate 76, answer 7",
+   "answer_pdf_page": 115,
+   "overlap": 0.9117,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 2.02313,
-     "y": 3.42771,
-     "rotation": -45.38893,
+     "piece": "TangPara",
+     "x": 2.78108,
+     "y": 3.1281,
+     "rotation": 134.52649,
      "mirror": 1
     },
     {
      "piece": "TangSmalTri",
-     "x": 1.31124,
-     "y": 2.72542,
-     "rotation": -135.38893,
+     "x": 2.31329,
+     "y": 3.84978,
+     "rotation": -44.16968,
      "mirror": 1
     },
     {
-     "piece": "TangBigTri",
-     "x": 2.01353,
-     "y": 2.01353,
-     "rotation": -90.38893,
+     "piece": "TangMedTri",
+     "x": 1.35771,
+     "y": 1.63814,
+     "rotation": 44.30131,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 2.29207,
+     "y": 2.35358,
+     "rotation": -50.5722,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.32465,
+     "y": 2.9404,
+     "rotation": -141.14663,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
      "x": 0.0,
-     "y": 0.02715,
-     "rotation": -0.38893,
+     "y": 0.0665,
+     "rotation": -1.42027,
      "mirror": 1
     },
     {
-     "piece": "TangMedTri",
-     "x": 1.30164,
-     "y": 1.31124,
-     "rotation": 44.61107,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 2.72542,
-     "y": 2.71582,
-     "rotation": -135.38893,
-     "mirror": 1
-    },
-    {
-     "piece": "TangPara",
-     "x": 0.60895,
-     "y": 3.43731,
-     "rotation": -45.38893,
+     "piece": "TangBigTri",
+     "x": 2.26816,
+     "y": 1.99973,
+     "rotation": -89.05305,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8603,
+   "answer_box_at_490px": [
+    223,
+    235,
+    283,
+    285
    ]
   }
  },
@@ -43641,59 +45243,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Medalla.005",
-   "overlap": 0.9374,
+   "source": "Printed answer key",
+   "id": "PDF p. 116, printed plate 77, answer 7",
+   "answer_pdf_page": 116,
+   "overlap": 0.8098,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 0.99877,
-     "y": 1.04836,
-     "rotation": -92.84226,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 0.04959,
-     "y": 2.09671,
-     "rotation": -92.84226,
-     "mirror": 1
-    },
-    {
      "piece": "TangBigTri",
-     "x": 2.98808,
-     "y": 2.94125,
-     "rotation": 132.15774,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.94795,
-     "y": 0.0,
-     "rotation": 87.15774,
+     "x": 3.45702,
+     "y": 4.13288,
+     "rotation": 133.02507,
      "mirror": 1
     },
     {
      "piece": "TangMedTri",
-     "x": 2.10247,
-     "y": 2.98996,
-     "rotation": 177.15774,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 2.01252,
-     "y": 0.99499,
-     "rotation": -2.84232,
+     "x": 2.26184,
+     "y": 3.78456,
+     "rotation": 178.91908,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.05426,
-     "y": 2.04381,
-     "rotation": -2.84252,
+     "x": 3.60198,
+     "y": 3.81724,
+     "rotation": -177.2073,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.0,
+     "y": 2.38407,
+     "rotation": -85.91438,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.50896,
+     "y": 2.43715,
+     "rotation": 178.12212,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.96934,
+     "y": 1.35795,
+     "rotation": 2.48955,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.52068,
+     "y": 0.04541,
+     "rotation": -2.60256,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8745,
+   "answer_box_at_490px": [
+    102,
+    108,
+    135,
+    143
    ]
   }
  },
@@ -47257,7 +48867,71 @@
      7.8632
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 116, printed plate 79, answer 1",
+   "answer_pdf_page": 116,
+   "overlap": 0.7947,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 0.12673,
+     "y": 8.02672,
+     "rotation": -46.77147,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.92466,
+     "y": 4.61019,
+     "rotation": 133.22853,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.52569,
+     "y": 4.32574,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.86567,
+     "y": 3.03353,
+     "rotation": -46.54816,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 2.08637,
+     "y": 2.14612,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.14119,
+     "y": 0.78509,
+     "rotation": 43.31532,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.23147,
+     "y": 0.0,
+     "rotation": 132.13759,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8658,
+   "answer_box_at_490px": [
+    46,
+    271,
+    80,
+    335
+   ]
+  }
  },
  {
   "pdf_page": 71,
@@ -47957,59 +49631,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-150",
-   "overlap": 0.9201,
+   "source": "Printed answer key",
+   "id": "PDF p. 116, printed plate 79, answer 6",
+   "answer_pdf_page": 116,
+   "overlap": 0.7739,
    "pieces": [
     {
      "piece": "TangSmalTri",
-     "x": 0.62682,
-     "y": 4.05913,
-     "rotation": -46.17923,
+     "x": 1.98711,
+     "y": 5.13895,
+     "rotation": 180.0,
      "mirror": 1
     },
     {
      "piece": "TangSmalTri",
-     "x": 2.04074,
-     "y": 4.03002,
-     "rotation": -46.17923,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 2.04074,
-     "y": 4.03002,
-     "rotation": -91.17923,
+     "x": 3.40418,
+     "y": 4.06814,
+     "rotation": 84.55967,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
      "x": 0.0,
-     "y": 2.07161,
-     "rotation": -1.17923,
+     "y": 2.76592,
+     "rotation": -2.64255,
      "mirror": 1
     },
     {
-     "piece": "TangMedTri",
-     "x": 0.45873,
-     "y": 0.06174,
-     "rotation": -1.17923,
+     "piece": "TangBigTri",
+     "x": 2.46889,
+     "y": 4.66153,
+     "rotation": -90.0,
      "mirror": 1
     },
     {
      "piece": "TangSqua",
-     "x": 1.4791,
-     "y": 1.04095,
-     "rotation": -1.17923,
+     "x": 1.62829,
+     "y": 2.40885,
+     "rotation": -91.84761,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.36844,
+     "y": 0.06534,
+     "rotation": 0.97102,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.4791,
-     "y": 1.04095,
-     "rotation": 178.82077,
+     "x": 3.77675,
+     "y": 0.0,
+     "rotation": 0.0,
      "mirror": -1
     }
+   ],
+   "puzzle_overlap": 0.8552,
+   "answer_box_at_490px": [
+    33,
+    380,
+    77,
+    423
    ]
   }
  },
@@ -49293,59 +50975,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Fletxa.001",
-   "overlap": 0.9574,
+   "source": "Printed answer key",
+   "id": "PDF p. 116, printed plate 80, answer 8",
+   "answer_pdf_page": 116,
+   "overlap": 0.8123,
    "pieces": [
     {
      "piece": "TangSmalTri",
-     "x": 1.03051,
-     "y": 0.0,
-     "rotation": 0.46535,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 2.99395,
-     "y": 3.01606,
-     "rotation": -89.53459,
+     "x": 2.35663,
+     "y": 4.21985,
+     "rotation": 93.01279,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
-     "x": 0.01019,
-     "y": 1.00388,
-     "rotation": 0.46535,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 4.01417,
-     "y": 2.0243,
-     "rotation": -179.5348,
+     "x": 2.66589,
+     "y": 4.8078,
+     "rotation": -90.0,
      "mirror": 1
     },
     {
      "piece": "TangMedTri",
-     "x": 1.99993,
-     "y": 3.0201,
-     "rotation": -179.53449,
+     "x": 1.99962,
+     "y": 3.78813,
+     "rotation": 178.8767,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.40763,
+     "y": 1.42042,
+     "rotation": 4.08562,
      "mirror": 1
     },
     {
      "piece": "TangSqua",
-     "x": 1.99389,
-     "y": 3.02006,
-     "rotation": -89.53452,
+     "x": 2.6837,
+     "y": 2.40415,
+     "rotation": -85.60129,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.92538,
+     "y": 2.55019,
+     "rotation": -176.82017,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 2.99385,
-     "y": 3.02818,
-     "rotation": 0.46546,
-     "mirror": -1
+     "x": 1.48714,
+     "y": 0.0,
+     "rotation": 1.4688,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8479,
+   "answer_box_at_490px": [
+    246,
+    360,
+    285,
+    405
    ]
   }
  },
@@ -49463,7 +51153,71 @@
      2.9451
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 81, answer 1",
+   "answer_pdf_page": 117,
+   "overlap": 0.8646,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 2.31556,
+     "y": 4.02359,
+     "rotation": -131.37852,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.43515,
+     "y": 3.9506,
+     "rotation": 137.25457,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.99892,
+     "y": 1.75368,
+     "rotation": 137.5448,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.46235,
+     "y": 0.23244,
+     "rotation": 47.60256,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.0,
+     "y": 1.56721,
+     "rotation": -45.7639,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.86508,
+     "y": 0.69264,
+     "rotation": -41.09951,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 3.1998,
+     "y": 1.41382,
+     "rotation": -136.34789,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.9034,
+   "answer_box_at_490px": [
+    67,
+    97,
+    135,
+    156
+   ]
+  }
  },
  {
   "pdf_page": 73,
@@ -49671,7 +51425,71 @@
      7.9398
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 81, answer 2",
+   "answer_pdf_page": 117,
+   "overlap": 0.8865,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 3.49231,
+     "y": 1.47003,
+     "rotation": 88.86558,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.01699,
+     "y": 3.40607,
+     "rotation": -88.8767,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.23834,
+     "y": 3.50502,
+     "rotation": -94.08562,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.25467,
+     "y": 2.26367,
+     "rotation": -44.1449,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.55891,
+     "y": 0.22313,
+     "rotation": 92.3533,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.10088,
+     "y": 2.13515,
+     "rotation": -92.89127,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.3077,
+     "y": 0.99265,
+     "rotation": -83.04704,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8627,
+   "answer_box_at_490px": [
+    52,
+    156,
+    102,
+    200
+   ]
+  }
  },
  {
   "pdf_page": 73,
@@ -49841,59 +51659,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrilater.incomplet.003",
-   "overlap": 0.9346,
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 81, answer 4",
+   "answer_pdf_page": 117,
+   "overlap": 0.909,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 1.41374,
-     "y": 0.03658,
-     "rotation": 136.48217,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 1.37717,
-     "y": 1.45032,
-     "rotation": -133.51819,
-     "mirror": 1
-    },
-    {
      "piece": "TangBigTri",
-     "x": 4.24122,
-     "y": 0.10973,
-     "rotation": 136.48217,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 3.47949,
-     "y": 2.21206,
-     "rotation": -43.51798,
+     "x": 4.15988,
+     "y": 2.50971,
+     "rotation": -42.61406,
      "mirror": 1
     },
     {
      "piece": "TangMedTri",
-     "x": 2.10233,
-     "y": 0.76173,
-     "rotation": 46.48228,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 4.20465,
-     "y": 1.52347,
-     "rotation": -133.51826,
+     "x": 2.47944,
+     "y": 1.11118,
+     "rotation": 48.07746,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.41374,
-     "y": 0.03658,
-     "rotation": 46.48174,
+     "x": 1.65941,
+     "y": 0.27336,
+     "rotation": 47.00253,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.65724,
+     "y": 0.27918,
+     "rotation": 136.16914,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 4.13127,
+     "y": 0.91591,
+     "rotation": -40.03026,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.42789,
+     "y": 1.61106,
+     "rotation": -133.63607,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.40635,
+     "y": 0.14891,
+     "rotation": 141.04409,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8424,
+   "answer_box_at_490px": [
+    51,
+    200,
+    151,
+    242
    ]
   }
  },
@@ -50077,59 +51903,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-45",
-   "overlap": 0.95,
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 82, answer 2",
+   "answer_pdf_page": 117,
+   "overlap": 0.8522,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 2.99998,
-     "y": 1.00721,
-     "rotation": -89.79327,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 4.99636,
-     "y": 2.01442,
-     "rotation": -179.79327,
-     "mirror": 1
-    },
-    {
      "piece": "TangBigTri",
-     "x": 2.99637,
-     "y": 2.0072,
-     "rotation": -179.79327,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.0036,
-     "y": 0.0,
-     "rotation": 0.20673,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 1.0036,
-     "y": 0.0,
-     "rotation": 90.20673,
+     "x": 3.34379,
+     "y": 2.49365,
+     "rotation": 180.0,
      "mirror": 1
     },
     {
      "piece": "TangSqua",
-     "x": 2.99998,
-     "y": 1.00721,
-     "rotation": 0.20673,
+     "x": 3.9252,
+     "y": 2.45146,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 6.29586,
+     "y": 2.53877,
+     "rotation": -177.39744,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.03769,
+     "y": 0.24307,
+     "rotation": 92.2026,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.57332,
+     "y": 0.11476,
+     "rotation": 0.0,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 5.00358,
-     "y": 0.01443,
-     "rotation": 0.20673,
+     "x": 6.22098,
+     "y": 0.13111,
+     "rotation": 1.36393,
      "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.96739,
+     "y": 1.0,
+     "rotation": -90.0,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8801,
+   "answer_box_at_490px": [
+    214,
+    122,
+    259,
+    161
    ]
   }
  },
@@ -50277,59 +52111,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page5-232",
-   "overlap": 0.9619,
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 82, answer 4",
+   "answer_pdf_page": 117,
+   "overlap": 0.8185,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 2.41415,
-     "y": 2.0115,
-     "rotation": -179.66968,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 1.41417,
-     "y": 2.00573,
-     "rotation": 90.33032,
+     "piece": "TangBigTri",
+     "x": 2.8243,
+     "y": 4.21649,
+     "rotation": 131.90594,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
-     "x": 2.82838,
-     "y": 3.0139,
-     "rotation": 135.33032,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.41419,
-     "y": 1.99997,
-     "rotation": -89.66968,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 2.42568,
-     "y": 0.01153,
-     "rotation": 90.33032,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 1.4084,
-     "y": 3.00572,
-     "rotation": -89.66968,
+     "x": 2.26064,
+     "y": 3.96162,
+     "rotation": -178.93909,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.41993,
-     "y": 1.00575,
-     "rotation": 90.33032,
+     "x": 2.59616,
+     "y": 3.74781,
+     "rotation": 91.4688,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.28903,
+     "y": 1.36418,
+     "rotation": 2.60256,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.73873,
+     "y": 0.33692,
+     "rotation": 91.27303,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.27857,
+     "y": 1.06775,
+     "rotation": -85.60129,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.49692,
+     "y": 0.98639,
+     "rotation": -80.53768,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8761,
+   "answer_box_at_490px": [
+    181,
+    200,
+    210,
+    237
    ]
   }
  },
@@ -50383,59 +52225,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-48",
-   "overlap": 0.9588,
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 82, answer 5",
+   "answer_pdf_page": 117,
+   "overlap": 0.7778,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 3.98964,
-     "y": 1.04058,
-     "rotation": 90.58204,
+     "piece": "TangMedTri",
+     "x": 2.67604,
+     "y": 2.66902,
+     "rotation": 3.50353,
      "mirror": 1
     },
     {
      "piece": "TangSmalTri",
-     "x": 2.98969,
-     "y": 1.03042,
-     "rotation": -179.41796,
+     "x": 3.38563,
+     "y": 2.52175,
+     "rotation": 177.39744,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 3.86576,
+     "y": 2.42898,
+     "rotation": -90.0,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
      "x": 0.0,
-     "y": 0.0,
-     "rotation": 0.58204,
+     "y": 0.02297,
+     "rotation": 0.0,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
-     "x": 3.97948,
-     "y": 2.04053,
-     "rotation": -89.41796,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 1.97958,
-     "y": 2.02021,
-     "rotation": 0.58204,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 2.97953,
-     "y": 2.03037,
-     "rotation": -179.41796,
+     "x": 5.36673,
+     "y": 1.99877,
+     "rotation": -87.99045,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 3.99979,
-     "y": 0.04063,
-     "rotation": 90.58204,
+     "x": 2.33355,
+     "y": 0.11348,
+     "rotation": -91.68468,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.95854,
+     "y": 0.06126,
+     "rotation": 87.39744,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8599,
+   "answer_box_at_490px": [
+    210,
+    200,
+    261,
+    237
    ]
   }
  },
@@ -50531,7 +52381,71 @@
      7.1933
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 83, answer 1",
+   "answer_pdf_page": 117,
+   "overlap": 0.8707,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 1.54612,
+     "y": 4.94933,
+     "rotation": -136.54816,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.41128,
+     "y": 3.49073,
+     "rotation": 138.69139,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.83307,
+     "y": 2.66917,
+     "rotation": 135.36965,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.96641,
+     "y": 2.39826,
+     "rotation": -43.86182,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 3.12611,
+     "y": 1.43346,
+     "rotation": 1.80874,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.12301,
+     "y": 1.2907,
+     "rotation": -43.33166,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.07711,
+     "y": 0.04039,
+     "rotation": 136.63658,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.852,
+   "answer_box_at_490px": [
+    67,
+    287,
+    137,
+    343
+   ]
+  }
  },
  {
   "pdf_page": 75,
@@ -50631,7 +52545,71 @@
      7.9188
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 117, printed plate 83, answer 2",
+   "answer_pdf_page": 117,
+   "overlap": 0.8035,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 4.56478,
+     "rotation": -42.70939,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.33657,
+     "y": 4.05492,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.45297,
+     "y": 3.85843,
+     "rotation": 91.70981,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.36124,
+     "y": 2.81329,
+     "rotation": -87.70939,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.60659,
+     "y": 0.69262,
+     "rotation": 93.01279,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.36379,
+     "y": 1.62604,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.94642,
+     "y": 0.1194,
+     "rotation": 137.41951,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.9176,
+   "answer_box_at_490px": [
+    84,
+    344,
+    126,
+    396
+   ]
+  }
  },
  {
   "pdf_page": 76,
@@ -51129,59 +53107,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrat.Desaparegut.001",
-   "overlap": 0.975,
+   "source": "Printed answer key",
+   "id": "PDF p. 118, printed plate 87, answer 1",
+   "answer_pdf_page": 118,
+   "overlap": 0.8234,
    "pieces": [
     {
      "piece": "TangSmalTri",
-     "x": 1.01068,
-     "y": 2.01064,
-     "rotation": 0.61599,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 1.02144,
-     "y": 1.01069,
-     "rotation": -89.38395,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 3.03208,
-     "y": 0.03226,
-     "rotation": 90.6162,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.99988,
-     "y": 3.02133,
-     "rotation": -179.38416,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 0.0215,
-     "y": 0.99995,
-     "rotation": 0.61574,
+     "x": 1.13025,
+     "y": 3.9311,
+     "rotation": 180.0,
      "mirror": 1
     },
     {
      "piece": "TangSqua",
-     "x": 0.03225,
-     "y": 0.0,
-     "rotation": 0.61627,
+     "x": 1.52544,
+     "y": 3.91802,
+     "rotation": -93.57633,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.02144,
-     "y": 1.01069,
-     "rotation": -179.38375,
+     "x": 0.12365,
+     "y": 1.73814,
+     "rotation": -91.14576,
      "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.76972,
+     "y": 0.46479,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.21172,
+     "y": 0.3633,
+     "rotation": 90.8551,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.49786,
+     "y": 2.16213,
+     "rotation": -89.19307,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.1644,
+     "y": 1.15079,
+     "rotation": -99.46232,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8741,
+   "answer_box_at_490px": [
+    50,
+    80,
+    86,
+    116
    ]
   }
  },
@@ -51451,7 +53437,71 @@
      7.8261
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 118, printed plate 87, answer 3",
+   "answer_pdf_page": 118,
+   "overlap": 0.855,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 2.13098,
+     "y": 3.67459,
+     "rotation": 178.33972,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.50482,
+     "y": 2.67371,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.75996,
+     "y": 3.54389,
+     "rotation": -92.64255,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.1918,
+     "y": 1.36069,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.37307,
+     "y": 2.21656,
+     "rotation": 90.0,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.61516,
+     "y": 0.07156,
+     "rotation": -1.66028,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.06238,
+     "y": 1.06043,
+     "rotation": -93.57633,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.873,
+   "answer_box_at_490px": [
+    49,
+    117,
+    86,
+    149
+   ]
+  }
  },
  {
   "pdf_page": 79,
@@ -57391,59 +59441,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrat.incomplet.061",
-   "overlap": 0.9654,
+   "source": "Printed answer key",
+   "id": "PDF p. 118, printed plate 94, answer 7",
+   "answer_pdf_page": 118,
+   "overlap": 0.8352,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 3.00662,
-     "y": 2.02,
-     "rotation": 90.38266,
-     "mirror": 1
+     "piece": "TangPara",
+     "x": 2.3647,
+     "y": 2.57196,
+     "rotation": -3.50353,
+     "mirror": -1
     },
     {
      "piece": "TangSmalTri",
-     "x": 2.00664,
-     "y": 2.01332,
-     "rotation": 90.38267,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 1.02002,
-     "y": 0.00668,
-     "rotation": 0.38243,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 3.00661,
-     "y": 2.01999,
-     "rotation": -179.61742,
+     "x": 2.62824,
+     "y": 2.68462,
+     "rotation": 92.2026,
      "mirror": 1
     },
     {
      "piece": "TangMedTri",
-     "x": 0.0,
-     "y": 2.99993,
-     "rotation": -89.61735,
+     "x": 0.03927,
+     "y": 3.58792,
+     "rotation": -89.1449,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.58309,
+     "y": 2.67131,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.29863,
+     "y": 2.37513,
+     "rotation": -177.54597,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.56354,
+     "y": 0.0835,
+     "rotation": 0.0,
      "mirror": 1
     },
     {
      "piece": "TangSqua",
-     "x": 0.01336,
-     "y": 0.99998,
-     "rotation": -89.61728,
+     "x": 0.0,
+     "y": 0.99954,
+     "rotation": -88.2643,
      "mirror": 1
-    },
-    {
-     "piece": "TangPara",
-     "x": 1e-05,
-     "y": 2.99993,
-     "rotation": -179.61725,
-     "mirror": -1
     }
+   ],
+   "puzzle_overlap": 0.8759,
+   "answer_box_at_490px": [
+    185,
+    337,
+    221,
+    370
    ]
   }
  },
@@ -58049,59 +60107,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Quadrat.incomplet.032",
-   "overlap": 0.942,
+   "source": "Printed answer key",
+   "id": "PDF p. 118, printed plate 94, answer 12",
+   "answer_pdf_page": 118,
+   "overlap": 0.7732,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 1.0053,
-     "y": 2.00528,
-     "rotation": 90.30384,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 0.99999,
-     "y": 3.00525,
-     "rotation": -89.69601,
-     "mirror": 1
-    },
-    {
      "piece": "TangBigTri",
-     "x": 1.00529,
-     "y": 2.00527,
-     "rotation": -89.69601,
+     "x": 3.82776,
+     "y": 1.77728,
+     "rotation": 94.39871,
      "mirror": 1
     },
     {
-     "piece": "TangBigTri",
-     "x": 3.01057,
-     "y": 1.01589,
-     "rotation": 90.30383,
+     "piece": "TangSmalTri",
+     "x": 1.12746,
+     "y": 2.83333,
+     "rotation": 90.0,
      "mirror": 1
     },
     {
      "piece": "TangMedTri",
      "x": 0.0,
-     "y": 2.99996,
-     "rotation": -89.69616,
+     "y": 3.51662,
+     "rotation": -89.06081,
      "mirror": 1
     },
     {
-     "piece": "TangSqua",
-     "x": 0.01061,
-     "y": 0.99999,
-     "rotation": -89.69644,
+     "piece": "TangSmalTri",
+     "x": 1.39412,
+     "y": 3.63333,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.53427,
+     "y": 2.00169,
+     "rotation": -87.39744,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 3.01587,
-     "y": 0.0159,
-     "rotation": 90.30351,
+     "x": 2.80487,
+     "y": 2.25505,
+     "rotation": -88.69805,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.16079,
+     "y": 1.0,
+     "rotation": -90.0,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.8602,
+   "answer_box_at_490px": [
+    254,
+    371,
+    290,
+    402
    ]
   }
  },
@@ -58339,57 +60405,58 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Trapezi.001",
-   "overlap": 0.9192,
+   "source": "Printed answer key",
+   "id": "PDF p. 119, printed plate 95, figure 2",
+   "answer_pdf_page": 119,
+   "overlap": 0.8017,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 1.05525,
-     "y": 2.02704,
-     "rotation": -91.59404,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 1e-05,
-     "y": 0.05563,
-     "rotation": -1.59372,
+     "piece": "TangBigTri",
+     "x": 0.15064,
+     "y": 6.23426,
+     "rotation": -93.36646,
      "mirror": 1
     },
     {
      "piece": "TangBigTri",
-     "x": 2.02705,
-     "y": 0.99961,
-     "rotation": 88.40584,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.13909,
-     "y": 5.05371,
-     "rotation": -91.59406,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 0.05564,
-     "y": 2.05486,
-     "rotation": -91.59426,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 2.02705,
-     "y": 0.99961,
-     "rotation": 178.40606,
+     "x": 2.27725,
+     "y": 1.72349,
+     "rotation": 87.54597,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.02743,
-     "y": 1.02743,
-     "rotation": 88.40587,
+     "x": 1.09702,
+     "y": 1.60016,
+     "rotation": 92.38594,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.2945,
+     "y": 2.3754,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.0,
+     "y": 2.30421,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.3301,
+     "y": 1.07605,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.0712,
+     "y": 0.0,
+     "rotation": 0.0,
      "mirror": 1
     }
    ]
@@ -60947,7 +63014,64 @@
      7.6
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 120, printed plate 99, figure 5",
+   "answer_pdf_page": 120,
+   "overlap": 0.7718,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 0.13636,
+     "y": 7.02918,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.06061,
+     "y": 5.6504,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.43226,
+     "y": 4.47572,
+     "rotation": 1.33222,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.27273,
+     "y": 3.98373,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.68309,
+     "y": 1.52739,
+     "rotation": -1.21888,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.0,
+     "y": 1.16555,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.42422,
+     "y": 0.0,
+     "rotation": 1.68468,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 120,
@@ -61061,7 +63185,64 @@
      7.6279
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 120, printed plate 99, figure 6",
+   "answer_pdf_page": 120,
+   "overlap": 0.8361,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 0.19002,
+     "y": 6.61866,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.42469,
+     "y": 6.47916,
+     "rotation": -84.28941,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.59725,
+     "y": 3.11327,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.21798,
+     "y": 4.98814,
+     "rotation": -91.59114,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.2391,
+     "y": 3.62244,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.39837,
+     "y": 1.08989,
+     "rotation": 178.72697,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.10468,
+     "y": 1.09919,
+     "rotation": -96.00901,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 120,
@@ -61409,7 +63590,64 @@
      7.3143
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 120, printed plate 99, figure 10",
+   "answer_pdf_page": 120,
+   "overlap": 0.8425,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 0.24316,
+     "y": 8.46932,
+     "rotation": -53.1301,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.10845,
+     "y": 5.04357,
+     "rotation": 43.06941,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.7551,
+     "y": 8.1141,
+     "rotation": -133.15239,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.0,
+     "y": 3.10467,
+     "rotation": 43.15239,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.6403,
+     "y": 4.12906,
+     "rotation": -137.5448,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.42783,
+     "y": 0.93618,
+     "rotation": 133.63607,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.05748,
+     "y": 0.72595,
+     "rotation": -46.54816,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 120,
@@ -62229,7 +64467,64 @@
      4.6667
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 120, printed plate 100, figure 8",
+   "answer_pdf_page": 120,
+   "overlap": 0.8051,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 1.0,
+     "y": 3.94055,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.83441,
+     "y": 1.71409,
+     "rotation": 87.99045,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.15143,
+     "y": 3.63896,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.3692,
+     "y": 0.3954,
+     "rotation": 87.99045,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 4.14975,
+     "y": 2.35454,
+     "rotation": -87.8789,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.75398,
+     "y": 2.26899,
+     "rotation": -91.08092,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 4.94266,
+     "y": 1.1094,
+     "rotation": -176.82017,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 120,
@@ -69069,7 +71364,64 @@
      5.0
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 121, printed plate 105, figure 2",
+   "answer_pdf_page": 121,
+   "overlap": 0.7783,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 0.0,
+     "y": 3.83148,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.33724,
+     "y": 3.71297,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.42195,
+     "y": 1.08438,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 4.78439,
+     "y": 3.03689,
+     "rotation": -85.91438,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.06849,
+     "y": 1.65337,
+     "rotation": -2.2026,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.36507,
+     "y": 0.0,
+     "rotation": 48.65222,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.79041,
+     "y": 0.15715,
+     "rotation": 55.17551,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 121,
@@ -69367,7 +71719,64 @@
      4.1538
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 121, printed plate 106, figure 1",
+   "answer_pdf_page": 121,
+   "overlap": 0.8972,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 1.8841,
+     "y": 1.37641,
+     "rotation": 86.76899,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.14715,
+     "y": 3.3556,
+     "rotation": -92.40597,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 4.35578,
+     "y": 2.23444,
+     "rotation": 177.18444,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.24418,
+     "y": 1.15357,
+     "rotation": 4.39871,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.6462,
+     "y": 2.12187,
+     "rotation": -93.25722,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 4.02262,
+     "y": 0.0,
+     "rotation": -4.87927,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.29763,
+     "y": 0.06495,
+     "rotation": 90.0,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 121,
@@ -69505,7 +71914,64 @@
      1.434
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 121, printed plate 106, figure 2",
+   "answer_pdf_page": 121,
+   "overlap": 0.8824,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 6.66549,
+     "y": 3.2891,
+     "rotation": 178.64681,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.33859,
+     "y": 2.28286,
+     "rotation": 0.93919,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 3.26565,
+     "y": 2.12296,
+     "rotation": 176.18593,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 3.46986,
+     "y": 2.1732,
+     "rotation": -91.90915,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 0.10104,
+     "rotation": -1.39718,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.2293,
+     "y": 0.13884,
+     "rotation": -93.44739,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.32825,
+     "y": 0.0,
+     "rotation": 1.16914,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 122,
@@ -69791,7 +72257,64 @@
      3.75
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 122, printed plate 107, figure 3",
+   "answer_pdf_page": 122,
+   "overlap": 0.7948,
+   "pieces": [
+    {
+     "piece": "TangSqua",
+     "x": 4.09977,
+     "y": 4.16713,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 5.64,
+     "y": 2.76571,
+     "rotation": 56.30993,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.0,
+     "y": 3.58837,
+     "rotation": -45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.86544,
+     "y": 3.07627,
+     "rotation": -88.75464,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 5.20017,
+     "y": 0.56972,
+     "rotation": 91.33222,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.13616,
+     "y": 0.71971,
+     "rotation": 45.0,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 5.09075,
+     "y": 0.06727,
+     "rotation": 137.72631,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 122,
@@ -70377,7 +72900,64 @@
      2.1429
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 122, printed plate 108, figure 2",
+   "answer_pdf_page": 122,
+   "overlap": 0.7775,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 6.15203,
+     "y": 1.74289,
+     "rotation": 89.02898,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.26873,
+     "y": 3.01441,
+     "rotation": -41.98721,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.0998,
+     "y": 1.65648,
+     "rotation": 138.01279,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 6.54534,
+     "y": 1.53401,
+     "rotation": 54.46232,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.7927,
+     "y": 0.33592,
+     "rotation": -91.24536,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.0,
+     "y": 1.1076,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 5.31305,
+     "y": 0.0,
+     "rotation": 132.13759,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 122,
@@ -70621,7 +73201,64 @@
      2.7234
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 122, printed plate 109, figure 1",
+   "answer_pdf_page": 122,
+   "overlap": 0.8625,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 3.00931,
+     "y": 2.92672,
+     "rotation": -46.76239,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.41226,
+     "y": 2.22833,
+     "rotation": 138.01279,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.59005,
+     "y": 2.68276,
+     "rotation": -91.19349,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.31462,
+     "y": 1.37883,
+     "rotation": 138.36646,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.57867,
+     "y": 1.96706,
+     "rotation": -42.18444,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 8.28003,
+     "y": 0.37681,
+     "rotation": 2.45403,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.43169,
+     "y": 0.99779,
+     "rotation": -86.18593,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 122,
@@ -70915,7 +73552,64 @@
      6.9333
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 122, printed plate 109, figure 3",
+   "answer_pdf_page": 122,
+   "overlap": 0.8262,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 0.49159,
+     "y": 3.45516,
+     "rotation": 18.43495,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 3.63875,
+     "y": 3.07208,
+     "rotation": 143.1301,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.01917,
+     "y": 3.04678,
+     "rotation": -72.64598,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 4.92266,
+     "y": 1.64101,
+     "rotation": 153.43495,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 1.52438,
+     "rotation": -25.06746,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.46948,
+     "y": 0.2305,
+     "rotation": 113.49857,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.6133,
+     "y": 0.51258,
+     "rotation": 156.25051,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 122,
@@ -72253,7 +74947,64 @@
      2.5263
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 122, printed plate 110, figure 10",
+   "answer_pdf_page": 122,
+   "overlap": 0.7946,
+   "pieces": [
+    {
+     "piece": "TangPara",
+     "x": 6.2132,
+     "y": 4.42877,
+     "rotation": 134.06081,
+     "mirror": -1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 1.41421,
+     "y": 2.95305,
+     "rotation": -135.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.81559,
+     "y": 2.38566,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 4.53456,
+     "y": 2.53242,
+     "rotation": -48.01279,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 5.73186,
+     "y": 0.84583,
+     "rotation": 135.57873,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 5.50186,
+     "y": 1.679,
+     "rotation": -50.19443,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 7.13032,
+     "y": 1.41146,
+     "rotation": -138.57633,
+     "mirror": 1
+    }
+   ]
+  }
  },
  {
   "pdf_page": 122,
@@ -72717,7 +75468,71 @@
      7.9365
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 111, answer 1",
+   "answer_pdf_page": 123,
+   "overlap": 0.8423,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 0.38308,
+     "y": 5.3608,
+     "rotation": 3.2397,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.55437,
+     "y": 5.09725,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.29705,
+     "y": 3.78378,
+     "rotation": 175.91438,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.64692,
+     "y": 2.83894,
+     "rotation": 92.48955,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.04541,
+     "y": 3.61823,
+     "rotation": -92.60256,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.12004,
+     "y": 2.3098,
+     "rotation": -178.12212,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.4336,
+     "y": 0.03278,
+     "rotation": -0.93919,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8466,
+   "answer_box_at_490px": [
+    60,
+    64,
+    83,
+    113
+   ]
+  }
  },
  {
   "pdf_page": 87,
@@ -73063,7 +75878,71 @@
      6.3226
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 111, answer 4",
+   "answer_pdf_page": 123,
+   "overlap": 0.8294,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 0.25917,
+     "y": 5.51133,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.0,
+     "y": 5.11312,
+     "rotation": -81.8699,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.29569,
+     "y": 5.20712,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.47091,
+     "y": 4.0319,
+     "rotation": -0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.18534,
+     "y": 2.69558,
+     "rotation": -4.18492,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.34192,
+     "y": 0.30421,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.03772,
+     "y": 2.0,
+     "rotation": -90.0,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8402,
+   "answer_box_at_490px": [
+    60,
+    115,
+    83,
+    164
+   ]
+  }
  },
  {
   "pdf_page": 87,
@@ -73189,7 +76068,71 @@
      7.6748
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 111, answer 5",
+   "answer_pdf_page": 123,
+   "overlap": 0.7803,
+   "pieces": [
+    {
+     "piece": "TangMedTri",
+     "x": 0.31548,
+     "y": 5.78068,
+     "rotation": -6.58194,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.52174,
+     "y": 3.27847,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.17245,
+     "y": 4.92918,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.25291,
+     "y": 1.47873,
+     "rotation": -2.72631,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.03224,
+     "y": 1.19084,
+     "rotation": -91.84761,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.36738,
+     "y": 1.28068,
+     "rotation": -177.39744,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.57367,
+     "y": 0.0,
+     "rotation": 2.60256,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8773,
+   "answer_box_at_490px": [
+    83,
+    115,
+    105,
+    164
+   ]
+  }
  },
  {
   "pdf_page": 87,
@@ -73273,59 +76216,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Torre.033",
-   "overlap": 0.9141,
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 111, answer 6",
+   "answer_pdf_page": 123,
+   "overlap": 0.8166,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 0.99632,
-     "y": 4.00671,
-     "rotation": -89.96305,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 0.00064,
-     "y": 2.00001,
-     "rotation": 0.03689,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.00064,
-     "y": 2.0,
-     "rotation": -89.96305,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 2.00193,
-     "y": 0.0013,
-     "rotation": 90.0371,
-     "mirror": 1
-    },
-    {
      "piece": "TangMedTri",
-     "x": 0.02359,
-     "y": 4.0182,
-     "rotation": 0.0372,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSqua",
-     "x": 1.0,
-     "y": 3.00064,
-     "rotation": -89.96312,
+     "x": 0.31823,
+     "y": 5.4195,
+     "rotation": 5.19443,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 0.00064,
-     "y": 2.0,
-     "rotation": -89.96314,
+     "x": 0.33364,
+     "y": 5.21299,
+     "rotation": 175.91438,
      "mirror": -1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.0,
+     "y": 3.75958,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.35846,
+     "y": 3.73035,
+     "rotation": 172.23483,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.49346,
+     "y": 2.64956,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.36565,
+     "y": 0.35835,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.04283,
+     "y": 1.99975,
+     "rotation": -89.09062,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.9046,
+   "answer_box_at_490px": [
+    105,
+    115,
+    134,
+    164
    ]
   }
  },
@@ -73419,59 +76370,67 @@
    ]
   ],
   "layout": {
-   "source": "Peces",
-   "id": "Torre.033",
-   "overlap": 0.9197,
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 111, answer 7",
+   "answer_pdf_page": 123,
+   "overlap": 0.8383,
    "pieces": [
     {
-     "piece": "TangSmalTri",
-     "x": 1.05605,
-     "y": 3.01823,
-     "rotation": -91.07391,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 0.05937,
-     "y": 3.04297,
-     "rotation": -1.07397,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 2.03714,
-     "y": 1.99965,
-     "rotation": 178.92588,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.0,
-     "y": 0.03749,
-     "rotation": -1.07397,
-     "mirror": 1
-    },
-    {
      "piece": "TangMedTri",
-     "x": 0.05107,
-     "y": 4.05543,
-     "rotation": -1.07423,
+     "x": 0.24413,
+     "y": 5.29292,
+     "rotation": -1.04163,
      "mirror": 1
     },
     {
-     "piece": "TangSqua",
-     "x": 1.05605,
-     "y": 3.01821,
-     "rotation": 178.9261,
+     "piece": "TangSmalTri",
+     "x": 0.08526,
+     "y": 3.97802,
+     "rotation": -2.29061,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.0748,
-     "y": 4.01804,
-     "rotation": -91.07389,
+     "x": 1.30098,
+     "y": 4.8206,
+     "rotation": -88.69805,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.0,
+     "y": 3.63734,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.2548,
+     "y": 3.59726,
+     "rotation": -92.48955,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.07506,
+     "y": 2.30403,
+     "rotation": 178.12212,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.31377,
+     "y": 0.0,
+     "rotation": 0.0,
      "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.9298,
+   "answer_box_at_490px": [
+    43,
+    171,
+    68,
+    220
    ]
   }
  },
@@ -73551,7 +76510,71 @@
      6.3226
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 111, answer 8",
+   "answer_pdf_page": 123,
+   "overlap": 0.7958,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 0.23548,
+     "y": 5.56403,
+     "rotation": 2.48955,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.62771,
+     "y": 4.4574,
+     "rotation": 94.18492,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.05032,
+     "y": 5.29753,
+     "rotation": -91.97493,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 1.38729,
+     "y": 5.14288,
+     "rotation": -92.60256,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.22414,
+     "y": 2.73986,
+     "rotation": 1.08092,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.38232,
+     "y": 0.37832,
+     "rotation": 89.07595,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.09666,
+     "y": 2.09432,
+     "rotation": -92.77022,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8908,
+   "answer_box_at_490px": [
+    68,
+    171,
+    90,
+    220
+   ]
+  }
  },
  {
   "pdf_page": 87,
@@ -73807,7 +76830,71 @@
      6.7257
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 111, answer 10",
+   "answer_pdf_page": 123,
+   "overlap": 0.8171,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 1.42717,
+     "y": 6.56794,
+     "rotation": -94.96974,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 0.0,
+     "y": 4.41493,
+     "rotation": -92.72631,
+     "mirror": -1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 1.43239,
+     "y": 5.12805,
+     "rotation": -90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.15741,
+     "y": 4.15618,
+     "rotation": 0.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 2.10012,
+     "y": 3.79255,
+     "rotation": -179.06081,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.28299,
+     "y": 1.50597,
+     "rotation": -3.57633,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 0.10116,
+     "y": 0.0,
+     "rotation": 0.0,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8411,
+   "answer_box_at_490px": [
+    113,
+    171,
+    138,
+    220
+   ]
+  }
  },
  {
   "pdf_page": 88,
@@ -73925,7 +77012,71 @@
      2.3529
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 112, answer 1",
+   "answer_pdf_page": 123,
+   "overlap": 0.8123,
+   "pieces": [
+    {
+     "piece": "TangPara",
+     "x": 2.64078,
+     "y": 2.49429,
+     "rotation": 176.34778,
+     "mirror": -1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 5.87472,
+     "y": 2.39894,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.0,
+     "y": 0.32395,
+     "rotation": -3.36646,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 2.35044,
+     "y": 1.02221,
+     "rotation": 46.63658,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 6.12198,
+     "y": 2.28406,
+     "rotation": -133.45184,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 6.43215,
+     "y": 2.05711,
+     "rotation": -91.66028,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 3.74041,
+     "y": 1.05464,
+     "rotation": -88.15239,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8422,
+   "answer_box_at_490px": [
+    162,
+    51,
+    225,
+    82
+   ]
+  }
  },
  {
   "pdf_page": 88,
@@ -77227,7 +80378,71 @@
      1.6364
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 114, answer 1",
+   "answer_pdf_page": 123,
+   "overlap": 0.8271,
+   "pieces": [
+    {
+     "piece": "TangBigTri",
+     "x": 3.24139,
+     "y": 1.74447,
+     "rotation": -49.70785,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 7.95632,
+     "y": 0.08581,
+     "rotation": 134.34146,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 6.83076,
+     "y": 1.57433,
+     "rotation": -45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 7.77679,
+     "y": 0.74236,
+     "rotation": -42.27369,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 0.73106,
+     "y": 1.63209,
+     "rotation": -136.97493,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 2.30176,
+     "y": 0.03301,
+     "rotation": 133.5312,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 2.12832,
+     "y": 0.74178,
+     "rotation": -45.93919,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8649,
+   "answer_box_at_490px": [
+    167,
+    260,
+    228,
+    283
+   ]
+  }
  },
  {
   "pdf_page": 90,
@@ -77365,7 +80580,71 @@
      1.6364
     ]
    ]
-  ]
+  ],
+  "layout": {
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 114, answer 2",
+   "answer_pdf_page": 123,
+   "overlap": 0.8221,
+   "pieces": [
+    {
+     "piece": "TangSmalTri",
+     "x": 0.86032,
+     "y": 1.70564,
+     "rotation": -45.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSqua",
+     "x": 0.0,
+     "y": 0.85257,
+     "rotation": -39.80557,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.0595,
+     "y": 1.53818,
+     "rotation": -43.02507,
+     "mirror": 1
+    },
+    {
+     "piece": "TangPara",
+     "x": 5.76448,
+     "y": 0.92744,
+     "rotation": -133.15239,
+     "mirror": -1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 3.96063,
+     "y": 0.08448,
+     "rotation": 135.6296,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 8.12286,
+     "y": 1.45093,
+     "rotation": -133.49256,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 8.4179,
+     "y": 0.17324,
+     "rotation": 48.81407,
+     "mirror": 1
+    }
+   ],
+   "puzzle_overlap": 0.8427,
+   "answer_box_at_490px": [
+    228,
+    260,
+    290,
+    283
+   ]
+  }
  },
  {
   "pdf_page": 90,
@@ -78137,59 +81416,67 @@
    ]
   ],
   "layout": {
-   "source": "KiloGram",
-   "id": "page1-3",
-   "overlap": 0.9328,
+   "source": "Printed answer key",
+   "id": "PDF p. 123, printed plate 114, answer 8",
+   "answer_pdf_page": 123,
+   "overlap": 0.789,
    "pieces": [
     {
      "piece": "TangSmalTri",
-     "x": 5.05646,
-     "y": 1.99914,
-     "rotation": 178.32072,
-     "mirror": 1
-    },
-    {
-     "piece": "TangSmalTri",
-     "x": 1.02888,
-     "y": 1.11679,
-     "rotation": 88.32072,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 2.99871,
-     "y": 0.05861,
-     "rotation": -1.67928,
-     "mirror": 1
-    },
-    {
-     "piece": "TangBigTri",
-     "x": 0.05861,
-     "y": 2.14567,
-     "rotation": -91.67928,
-     "mirror": 1
-    },
-    {
-     "piece": "TangMedTri",
-     "x": 4.02759,
-     "y": 1.02888,
-     "rotation": 178.32072,
+     "x": 1.04111,
+     "y": 2.03731,
+     "rotation": 86.82017,
      "mirror": 1
     },
     {
      "piece": "TangSqua",
-     "x": 2.05775,
-     "y": 2.08706,
-     "rotation": -91.67928,
+     "x": 3.64549,
+     "y": 3.00569,
+     "rotation": 180.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangSmalTri",
+     "x": 6.38092,
+     "y": 1.8755,
+     "rotation": 86.82017,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 0.07542,
+     "y": 2.56872,
+     "rotation": -92.16108,
      "mirror": 1
     },
     {
      "piece": "TangPara",
-     "x": 1.02888,
-     "y": 1.11679,
-     "rotation": 178.32072,
-     "mirror": -1
+     "x": 6.31539,
+     "y": 0.69663,
+     "rotation": 90.0,
+     "mirror": 1
+    },
+    {
+     "piece": "TangBigTri",
+     "x": 1.73103,
+     "y": 1.48659,
+     "rotation": -48.01279,
+     "mirror": 1
+    },
+    {
+     "piece": "TangMedTri",
+     "x": 4.16814,
+     "y": 0.39242,
+     "rotation": 0.0,
+     "mirror": 1
     }
+   ],
+   "puzzle_overlap": 0.861,
+   "answer_box_at_490px": [
+    166,
+    316,
+    205,
+    336
    ]
   }
  },

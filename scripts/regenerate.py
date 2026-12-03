@@ -74,6 +74,7 @@ def main():
         ("supplement.py", []),
         ("match.py", []),
         ("reconstruct.py", []),
+        ("recover_answers.py", []),
         ("build_latex.py", []),
     ):
         run(sys.executable, str(ROOT / "scripts" / script), *extra, cwd=ROOT, env=env)

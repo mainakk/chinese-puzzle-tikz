@@ -6,6 +6,8 @@
 \usepackage{adjustbox}
 \usepackage{TangramTikz}
 \usepackage{fancyhdr}
+\usepackage[colorlinks=true,linkcolor=Ink]{hyperref}
+\usepackage{bookmark}
 \definecolor{Ink}{HTML}{203C32}
 \definecolor{Muted}{HTML}{4C6057}
 \setlength{\parindent}{0pt}
@@ -16,21 +18,20 @@
 \fancyhead[L]{\small\sffamily Chinese Puzzle}
 \fancyhead[R]{\small\sffamily Tangram catalogue}
 \fancyfoot[R]{\small\sffamily\thepage}
-\newif\ifshowoutlines
-\showoutlinesfalse
-\newcommand{\plateheading}[2]{\vspace*{1mm}{\large\sffamily\bfseries Printed pages #1 to #2}\par\medskip}
+\newcommand{\plateheading}[2]{\vspace*{1mm}{\large\sffamily\bfseries
+  \ifnum\pdfstrcmp{#1}{#2}=0 Printed page #1\else Printed pages #1 to #2\fi}\par\medskip}
 \newenvironment{puzzletile}[3]{%
   \def\PuzzleTileKind{#2}\def\PuzzleTileSource{#3}%
-  \begin{minipage}[t][1.34in][t]{.239\linewidth}%
+  \begin{minipage}[t][4.15in][t]{.48\linewidth}%
   \centering\sffamily
-  {\small\bfseries #1}\par
+  {\large\bfseries #1}\par
   \vspace{1mm}%
-  \begin{minipage}[c][.81in][c]{\linewidth}\centering
-    \begin{adjustbox}{max totalsize={.90\linewidth}{.78in}}%
+  \begin{minipage}[c][3.32in][c]{\linewidth}\centering
+    \begin{adjustbox}{min width=.94\linewidth,max totalsize={.94\linewidth}{3.18in}}%
 }{%
     \end{adjustbox}%
   \end{minipage}\par
-  \vspace{.5mm}{\fontsize{7}{8}\selectfont\color{Muted}\PuzzleTileKind\par\PuzzleTileSource\par}%
+  \vspace{.5mm}{\small\color{Muted}\PuzzleTileKind\par\PuzzleTileSource\par}%
   \end{minipage}%
 }
 \input{plates.tex}
@@ -41,18 +42,18 @@
 \vspace{.13in}
 {\Large\sffamily Tangram catalogue\par}
 \vspace{.45in}
-{\large\bfseries \PuzzleCount\ scanned entries, \LayoutCount\ seven-piece reconstructions\par}
+{\large\bfseries \PuzzleCount\ scanned entries and \LayoutCount\ seven-piece solutions\par}
 \medskip
 The catalogue uses the printed book page and figure index. Each tile also gives
 the PDF page in the scan. The letters on printed pages 13--14 are indexed by
 letter.
 \medskip\par
-\textbf{Seven pieces} identifies a geometry-checked TangramTikz layout. The
-percentage is silhouette overlap with the extracted scan. Database candidates
-can give a different internal arrangement for the same outline.
+\textbf{Puzzles} presents the scan-derived silhouettes, with up to four figures
+per page. A figure with a recovered or reconstructed layout links to its solution.
 \medskip\par
-\textbf{Vector outline} identifies a trace made from the visible silhouette.
-These figures remain editable TikZ paths. Their piece placements are unresolved.
+\textbf{Solutions} follows all the puzzle pages. It includes \KeyLayoutCount\
+layouts read from the printed answer key. A database reconstruction can use a
+different internal arrangement for the same outline.
 The 20 dual-figure challenges on printed page 121 appear as paired outlines.
 \medskip\par
 The inventory includes the worked example on printed page 11 and answer-key
@@ -61,10 +62,12 @@ printed page 126 to the solutions divider at 131. The contents of 127--130
 could not be established.
 \medskip\par
 Scan seams, creases and touching figures can affect the extracted shapes.
-For all source traces, set \verb|\showoutlinestrue| in \texttt{catalogue.tex}.
-\begin{center}
-\WorkedExample
-\end{center}
 \clearpage
+\pdfbookmark[0]{Puzzles}{puzzles}
+\fancyhead[R]{\small\sffamily Puzzles}
 \PuzzlePlates
+\clearpage
+\pdfbookmark[0]{Solutions}{solutions}
+\fancyhead[R]{\small\sffamily Solutions}
+\SolutionPlates
 \end{document}

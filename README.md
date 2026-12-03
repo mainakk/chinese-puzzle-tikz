@@ -1,6 +1,6 @@
 # Chinese Puzzle Tangram Catalogue
 
-An editable LaTeX catalogue of the tangrams in the supplied *Chinese Puzzle* scan. Each figure has a vector outline. Where the scan and available piece positions support a reconstruction, the default plate uses actual TangramTikz pieces.
+An editable LaTeX catalogue of the tangrams in the supplied *Chinese Puzzle* scan. The puzzle section shows up to four large vector silhouettes per page. The solutions section follows the puzzles and uses actual TangramTikz pieces. Each solved puzzle links to its solution.
 
 - `catalogue.pdf` is the compiled catalogue.
 - `catalogue.tex` sets the page layout and display mode.
@@ -12,13 +12,13 @@ The catalogue includes the worked example, visible puzzle plates, and answer-key
 
 ## Build from the checked-in sources
 
-Install a TeX distribution with TangramTikz, TikZ, `adjustbox`, `fancyhdr`, `geometry`, and Latin Modern. From the repository root:
+Install a TeX distribution with TangramTikz, TikZ, `adjustbox`, `fancyhdr`, `geometry`, `hyperref`, `bookmark`, and Latin Modern. From the repository root:
 
 ```sh
 pdflatex -interaction=nonstopmode -halt-on-error catalogue.tex
 ```
 
-Set `\showoutlinestrue` in `catalogue.tex` to display the scan-derived outlines throughout. After editing the JSON, run `python scripts/build_latex.py` to regenerate `plates.tex`.
+After editing the JSON, run `python scripts/build_latex.py` to regenerate `plates.tex`.
 
 ## Regenerate from the scan
 
@@ -32,6 +32,8 @@ python scripts/regenerate.py "/path/to/Chinese Puzzle.pdf" --compile
 The input scan is supplied locally. The command checks its SHA-256 because figure boundaries and page assignments are specific to that scan. Intermediate images, diagnostic contact sheets, and downloaded data go in `.work/` by default. Use `--work-dir` to override it. The checked-in JSON and LaTeX build independently of the original scan and databases.
 
 The generator thresholds page images, groups ink components, and applies hand-selected crops to difficult plates and figures recovered from the answer key. It matches silhouettes against pinned KiloGram SVGs and the classic seven-piece Peces catalogue. A layout requires all seven canonical pieces at a common scale, at least 91% silhouette intersection over union at preview resolution, and pairwise piece overlap within 2.5% of the smaller piece. Reconstructed seams can differ from the book's solution. Scan damage and tightly spaced figures can affect the vector contours.
+
+The answer-key pass uses the printed seams as independent piece evidence. It assigns the seven ink components to the piece inventory, fits a common scale and records the solution page. For entries with a separate puzzle silhouette, it checks the match against that plate. The answer-key overlap measures the fit to the separated pieces and is distinct from the database silhouette overlap.
 
 ## Sources
 
