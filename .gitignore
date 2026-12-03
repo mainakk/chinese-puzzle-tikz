@@ -1,0 +1,8 @@
+.work/
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.synctex.gz
+Chinese Puzzle.pdf
