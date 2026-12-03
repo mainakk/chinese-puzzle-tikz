@@ -1,6 +1,6 @@
 # Chinese Puzzle Tangram Catalogue
 
-An editable LaTeX catalogue of the tangrams in the supplied *Chinese Puzzle* scan. The puzzle section shows up to four large vector silhouettes per page. The solutions section follows the puzzles and uses actual TangramTikz pieces. Each solved puzzle links to its solution.
+An editable LaTeX catalogue of the tangrams in the supplied *Chinese Puzzle* scan. The puzzle section shows up to four large vector silhouettes per page. For a solved puzzle, the puzzle and solution are generated from the same TangramTikz piece placements. The puzzle uses solid fills and links to the solution, which shows the piece borders. Unresolved figures use editable TikZ outlines traced from the scan.
 
 - `catalogue.pdf` is the compiled catalogue.
 - `catalogue.tex` sets the page layout and display mode.

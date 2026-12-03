@@ -22,14 +22,15 @@ def outline(entry):
     )
 
 
-def piece_layout(layout):
+def piece_layout(layout, solution):
     code = [r"\begin{EnvTangramTikz}"]
+    style = "TangSol" if solution else "TangPuzz"
     for piece in layout["pieces"]:
         # The package applies the reflection in the local piece frame.
         transform = f"rotate={piece['rotation']:g},xscale={piece['mirror']}"
         point = f"{piece['x']:g},{piece['y']:g}"
         code.append(
-            r"\PieceTangram[TangSol={Ink}]<"
+            rf"\PieceTangram[{style}={{Ink}}]<"
             + transform
             + ">("
             + point
@@ -60,14 +61,18 @@ def tile(entry, solution=False):
                 "Scan components": "Visible pieces in the scan",
             }.get(source, f"Reconstructed from {source}")
         )
-        diagram = piece_layout(layout)
+        diagram = piece_layout(layout, solution=True)
     else:
         kind = (
             rf"\hyperlink{{solution-{key}}}{{View solution}}"
             if "layout" in entry
             else "Piece placement unresolved"
         )
-        diagram = outline(entry)
+        diagram = (
+            piece_layout(entry["layout"], solution=False)
+            if "layout" in entry
+            else outline(entry)
+        )
     origin = f"PDF p. {entry['pdf_page']}"
     if entry["section"] in ("answer key", "example", "paired challenge"):
         origin += " / " + entry["section"]
